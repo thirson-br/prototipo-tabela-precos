@@ -1,0 +1,6 @@
+pdfplumber>=0.11
+openpyxl>=3.1
+numpy>=1.26
+pillow>=10
+anthropic>=2.23   # só para o modo IA
+pydantic>=2       # só para o modo IA
